@@ -79,6 +79,19 @@ The project uses:
 ## Dataset
 The project includes a sample dataset containing 50 student feedback records.
 
+## Model Evaluation
+
+The Naive Bayes sentiment classification model
+was evaluated using an 80:20 train-test split.
+
+- Accuracy: 70%
+- Macro Precision: 70%
+- Macro Recall: 70%
+- Macro F1-Score: 67%
+
+The evaluation was performed on a small sample
+dataset of 50 feedback records.
+
 ## Author
 **Suvarna Dange**
 
