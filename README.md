@@ -6,6 +6,10 @@ IntelliFeedback AI is a Python-based student feedback analysis project that uses
 ## Project Overview
 The project helps analyze student feedback, understand sentiment distribution, and generate feedback reports through an interactive dashboard.
 
+## 📊 Dashboard Preview
+
+![IntelliFeedback AI Dashboard](screenshots/dashboard.png)
+
 ## Features
 - Student feedback dataset analysis
 - Text preprocessing
